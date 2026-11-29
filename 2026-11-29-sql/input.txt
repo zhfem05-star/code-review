@@ -1,0 +1,14 @@
+# 0) DB 준비 (한 번만)
+createdb -U postgres jaffle
+
+# 1) 초기화 + 테스트 데이터
+psql -U postgres -d jaffle -f seed.sql
+
+# 2) dbt 문법({{ ref() }})을 실제 테이블명으로 바꾸기 → compiled.sql
+python compile.py query.sql
+
+# 3) 실행
+psql -U postgres -d jaffle -f compiled.sql
+
+# 4) 중간 CTE를 따로 보고 싶으면 compiled.sql 끝의 "select * from final"을
+#    "select * from customer_payments" 같은 식으로 바꿔서 실행해 보세요.
