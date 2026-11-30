@@ -1,0 +1,25 @@
+# 시나리오 1: 기본 호출
+maxsize 3
+call 1
+call 2
+call 3
+state
+call 1
+state
+call 4
+state
+call 2
+state
+
+# 시나리오 2: 여러 스레드
+maxsize 2
+delay 0.2
+threads 4 'x'
+state
+delay 0
+
+# 시나리오 3: 여러 가지 인자
+maxsize 2
+call (1, 2)
+call [1, 2]
+state
