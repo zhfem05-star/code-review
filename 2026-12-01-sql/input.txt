@@ -1,0 +1,13 @@
+target_date=2026-11-30
+
+# 0) DB 준비 (한 번만)
+createdb -U postgres sales
+
+# 1) 초기화 + 테스트 데이터
+psql -U postgres -d sales -f seed.sql
+
+# 2) 적재 실행
+psql -U postgres -d sales -v target_date=2026-11-30 -f query.sql
+
+# 3) 결과 확인
+psql -U postgres -d sales -c "SELECT * FROM daily_sales_summary ORDER BY sales_date;"
