@@ -29,6 +29,24 @@
                 { "description": "pretty printing", "text": "-enable-pretty-printing", "ignoreFailures": true }
             ],
             "preLaunchTask": "C/C++: g++ 활성 파일 빌드"
+        },
+        {
+            "type": "debugpy",
+            "name": "Python: 활성 파일 디버그 (input.txt)",
+            "request": "launch",
+            "program": "${file}",
+            "args": ["${input:pyInputFile}"],
+            "cwd": "${fileDirname}",
+            "console": "integratedTerminal",
+            "justMyCode": false
+        }
+    ],
+    "inputs": [
+        {
+            "id": "pyInputFile",
+            "type": "promptString",
+            "description": "프로그램에 넘길 입력 파일 이름",
+            "default": "input.txt"
         }
     ]
 }
