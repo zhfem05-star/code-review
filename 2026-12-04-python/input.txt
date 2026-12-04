@@ -1,0 +1,33 @@
+# 사내 로그 수집 API가 돌려주는 NDJSON 응답을 흉내 낸 실험 시나리오
+# 명령 설명은 playground.py 맨 위 docstring 참고. 자유롭게 고치고 추가해 보세요.
+
+body b'{"ts":"09:00:01","level":"INFO","msg":"job start"}\n{"ts":"09:00:02","level":"WARN","msg":"retry 1"}\n{"ts":"09:00:05","level":"INFO","msg":"job done"}\n'
+lines 512
+
+body b'{"ts":"09:00:01","level":"INFO","msg":"job start"}\n{"ts":"09:00:02","level":"WARN","msg":"retry 1"}\n{"ts":"09:00:05","level":"INFO","msg":"job done"}\n'
+lines 20
+
+body b'{"id":1}\r\n{"id":2}\r\n{"id":3}\r\n'
+lines 512
+
+body b'{"id":1}\r\n{"id":2}\r\n{"id":3}\r\n'
+lines 5
+
+body b'{"id":1};{"id":2};{"id":3}'
+lines 512 b';'
+
+body b'{"id":1};{"id":2};{"id":3}'
+lines 4 b';'
+
+body b'alpha\nbeta\ngamma\n'
+content 4
+content 4
+
+body b'alpha\nbeta\ngamma\n'
+read_all
+content 4
+
+mode urllib3
+encoding utf-8
+body b'\xed\x95\x9c\xea\xb8\x80 \xeb\xa1\x9c\xea\xb7\xb8\n\xeb\x91\x98\xec\xa7\xb8 \xec\xa4\x84\n'
+content 2 decode
