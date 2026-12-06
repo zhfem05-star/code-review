@@ -1,0 +1,11 @@
+# 0) DB 준비 (한 번만)
+createdb -U postgres jaffle
+
+# 1) 초기화 + 테스트 데이터
+psql -U postgres -d jaffle -f seed.sql
+
+# 2) 모델 실행 (dbt 없이 SELECT만 그대로 실행)
+psql -U postgres -d jaffle -f query.sql
+
+# 3) 원본 테이블 확인
+psql -U postgres -d jaffle -c "SELECT * FROM jaffle_shop.orders ORDER BY user_id, order_date;"
