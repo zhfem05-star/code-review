@@ -1,0 +1,17 @@
+# 0) DB 준비 (한 번만)
+createdb -U postgres pagila
+
+# 1) 초기화 + 테스트 데이터 (프로시저도 함께 지워짐)
+psql -U postgres -d pagila -f seed.sql
+
+# 2) 프로시저 생성
+psql -U postgres -d pagila -f query.sql
+
+# 3) 프로시저 호출 — 커서를 읽으려면 한 트랜잭션 안에서 FETCH 해야 한다 (원본 주석의 사용 예와 같은 방식)
+psql -U postgres -d pagila -c "BEGIN; CALL rewards_report(3, 20, '2007-02-15'::date); FETCH ALL IN rewardees_count; FETCH ALL IN rewardees_detail; COMMIT;"
+
+# 4) 원본 데이터 확인
+psql -U postgres -d pagila -c "SELECT customer_id, count(*), sum(amount), min(payment_date), max(payment_date) FROM payment GROUP BY customer_id ORDER BY customer_id;"
+psql -U postgres -d pagila -c "SELECT tableoid::regclass AS partition, count(*) FROM payment GROUP BY 1 ORDER BY 1;"
+
+# 5) 파라미터를 바꿔 가며 직접 실험해 보세요 (월, 횟수, 금액)
