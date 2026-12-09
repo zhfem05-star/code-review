@@ -1,0 +1,6 @@
+2026-12-09T10:01:01 user-api ERROR timeout
+2026-12-09T10:01:02 payment-api ERROR 결제 승인 실패
+java.lang.IllegalStateException: card declined
+	at com.example.PaymentService.approve(PaymentService.java:88)
+2026-12-09T10:01:05 order-api ERROR timeout
+2026-12-09T10:01:06 user-api INFO ok

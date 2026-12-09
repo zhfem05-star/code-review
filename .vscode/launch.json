@@ -3,6 +3,14 @@
     "configurations": [
         {
             "type": "java",
+            "name": "ErrorLogAggregator",
+            "request": "launch",
+            "mainClass": "ErrorLogAggregator",
+            "projectName": "code-review_75851d12",
+            "args": "C:/side_project/code-review/2026-12-09-java/logs"
+        },
+        {
+            "type": "java",
             "name": "BackoffDemo",
             "request": "launch",
             "mainClass": "org.apache.kafka.common.utils.internals.BackoffDemo",
@@ -16,17 +24,26 @@
             "name": "C++: 활성 파일 디버그 (input.txt)",
             "request": "launch",
             "program": "${fileDirname}\\${fileBasenameNoExtension}.exe",
-            "args": ["input.txt"],
+            "args": [
+                "input.txt"
+            ],
             "cwd": "${fileDirname}",
             "stopAtEntry": false,
             "externalConsole": false,
             "MIMode": "gdb",
             "miDebuggerPath": "C:\\msys64\\ucrt64\\bin\\gdb.exe",
             "environment": [
-                { "name": "PATH", "value": "C:\\msys64\\ucrt64\\bin;${env:PATH}" }
+                {
+                    "name": "PATH",
+                    "value": "C:\\msys64\\ucrt64\\bin;${env:PATH}"
+                }
             ],
             "setupCommands": [
-                { "description": "pretty printing", "text": "-enable-pretty-printing", "ignoreFailures": true }
+                {
+                    "description": "pretty printing",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
             ],
             "preLaunchTask": "C/C++: g++ 활성 파일 빌드"
         },
@@ -35,7 +52,9 @@
             "name": "Python: 활성 파일 디버그 (input.txt)",
             "request": "launch",
             "program": "${file}",
-            "args": ["${input:pyInputFile}"],
+            "args": [
+                "${input:pyInputFile}"
+            ],
             "cwd": "${fileDirname}",
             "console": "integratedTerminal",
             "justMyCode": false

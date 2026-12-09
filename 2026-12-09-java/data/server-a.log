@@ -1,0 +1,7 @@
+2026-12-09T10:00:01 payment-api ERROR timeout
+2026-12-09T10:00:02 order-api INFO ok
+2026-12-09T10:00:03 payment-api ERROR db connection refused
+2026-12-09T10:00:04 user-api WARN slow query
+2026-12-09T10:00:05 order-api ERROR retry
+
+2026-12-09T10:00:07 search-api ERROR timeout
