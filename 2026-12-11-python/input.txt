@@ -1,0 +1,2 @@
+이번 과제의 입력은 data/orders.csv, data/settlements.jsonl 두 파일입니다.
+실행: python main.py data/orders.csv data/settlements.jsonl
