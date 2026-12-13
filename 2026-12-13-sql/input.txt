@@ -1,0 +1,14 @@
+오늘 과제: dbt-labs/jaffle-shop models/marts/orders.sql (미션 B, PostgreSQL)
+
+파일
+- query.sql      : 화면에 보여준 원본 그대로 (dbt 문법 {{ ref('...') }} 포함, 줄 번호 기준 파일)
+- query_run.sql  : {{ ref('x') }} 를 테이블 이름 x 로만 바꾼 실행용 사본 (줄 번호 동일)
+- seed.sql       : 상류 모델(stg_orders, order_items)을 흉내 낸 테이블 + 테스트 데이터
+
+실행 (로컬 PostgreSQL이 있을 때)
+  psql -d <db> -f seed.sql
+  psql -d <db> -f query_run.sql
+
+마지막 줄 select * 를 원하는 컬럼·정렬로 바꾸거나, 중간 CTE 이름을 select 해서
+단계별 결과(행 수, 컬럼)를 확인해 보면 분석에 도움이 된다.
+로컬 PostgreSQL이 없어도 "리뷰 제출" 때 Claude가 실행해서 확인해 준다.
