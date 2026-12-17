@@ -1,0 +1,9 @@
+이 과제는 input.txt를 쓰지 않습니다.
+
+실행 방법 (로컬 PostgreSQL이 있을 때)
+  psql -d <DB이름> -f seed.sql
+  psql -d <DB이름> -f query.sql > my_output.txt
+  fc my_output.txt expected_output.txt      (Windows)
+
+로컬 PostgreSQL이 없어도 "구현 제출"이라고 하면 Claude가 클라우드 PostgreSQL 16에서
+공개 예시와 숨은 테스트를 모두 실행해 채점합니다.
