@@ -1,0 +1,5 @@
+# web-01
+2026-12-16T08:00:01 GET /api/orders 200 35ms
+2026-12-16T08:00:02 POST /api/orders 201 80ms
+2026-12-16T08:00:03 GET /api/users 404 12ms
+2026-12-16T08:00:04 GET /api/orders 500 900ms

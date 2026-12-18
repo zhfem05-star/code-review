@@ -1,0 +1,12 @@
+# 오늘 코드는 로그 "폴더"를 인자로 받아요. 테스트 입력은 data/ 폴더에 있어요.
+
+# 컴파일 & 실행 (이 폴더에서)
+javac LogStatusAggregator.java
+java LogStatusAggregator data
+java LogStatusAggregator data 1
+
+# 대용량 로그 만들어서 돌려 보기
+python gen_data.py big 16 200000
+java LogStatusAggregator big 8
+
+# data/ 안의 .log 파일은 마음대로 고치거나 추가해도 돼요.

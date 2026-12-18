@@ -1,0 +1,5 @@
+2026-12-16T08:00:05 GET /health 200 2ms
+2026-12-16T08:00:06 GET /api/items 503 1200ms
+
+2026-12-16T08:00:07 GET /api/items 200 44ms
+2026-12-16T08:00:08 GET /api/items 200 51ms
