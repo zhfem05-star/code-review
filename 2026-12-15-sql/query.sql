@@ -3,8 +3,8 @@ WITH nov_orders AS (
     SELECT order_id
     FROM orders
     WHERE ordered_at >= '2026-11-01' AND ordered_at < '2026-12-01'
-      AND status <> 'cancelled'
-      OR status IS NULL
+      AND (status <> 'cancelled'
+      OR status IS NULL)
 ),
 item_sales AS (
     SELECT oi.product_id,
