@@ -1,0 +1,10 @@
+# A = Allocate, L = AllocateAligned
+A 10
+A 20
+L 16
+A 3
+L 8
+A 2000
+A 100
+A 3900
+A 900
