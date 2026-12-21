@@ -1,0 +1,8 @@
+{"user_id": "u2", "ts": "2026-12-01T10:05:00", "event": "page_view"}
+{"user_id": "u1", "ts": "2026-12-01T09:00:00", "event": "page_view"}
+{"user_id": "u1", "ts": "2026-12-01T09:10:00", "event": "add_to_cart"}
+{"user_id": "u1", "ts": "2026-12-01T09:20:00", "event": "purchase", "amount": 32000}
+{"user_id": "u1", "ts": "2026-12-01T11:00:00", "event": "page_view"}
+{"user_id": "u2", "ts": "2026-12-01T10:00:00", "event": "page_view"}
+not a json line
+{"user_id": "u3", "ts": "2026-12-01T12:00:00", "event": "click"}
