@@ -1,0 +1,12 @@
+실행 방법 (이 폴더에서)
+
+  python main.py report.json data/web-01.log data/web-02.log data/web-03.log
+
+  # Windows PowerShell에서 한 번에:
+  python main.py report.json (Get-ChildItem data\*.log).FullName
+
+  # 열린 파일 경고까지 보고 싶으면 개발 모드로:
+  python -X dev main.py report.json data/web-01.log
+
+data/ 에는 서버 3대의 액세스 로그 샘플(각 40줄 안팎)이 있습니다.
+결과는 report.json 으로 나옵니다.
