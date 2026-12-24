@@ -1,0 +1,7 @@
+ region | total_orders | delivered_orders | on_time_orders | sla_rate 
+--------+--------------+------------------+----------------+----------
+ SEOUL  |            4 |                3 |              2 |     66.7
+ BUSAN  |            3 |                2 |              1 |     50.0
+ DAEGU  |            1 |                1 |              1 |    100.0
+(3 rows)
+

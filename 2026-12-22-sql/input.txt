@@ -1,0 +1,8 @@
+이 과제는 input.txt를 쓰지 않습니다.
+
+실행 방법(로컬 PostgreSQL이 있을 때):
+  createdb sla_test
+  psql -d sla_test -f seed.sql
+  psql -d sla_test -f query.sql
+결과를 expected_output.txt와 비교하세요.
+로컬 PostgreSQL이 없으면 "구현 제출" 때 Claude가 PostgreSQL 16에서 실행해 채점합니다.
