@@ -1,0 +1,11 @@
+# 2026-12-23 Java 코드 리뷰 — 실행 방법
+# 이 프로그램은 표준 입력이 아니라 로그 파일 경로를 인자로 받는다.
+
+javac LogAggregator.java
+java LogAggregator data/access.log            # 작은 샘플, 스레드 4개(기본)
+java LogAggregator data/access.log 1          # 스레드 1개
+
+# 대용량 (생성 후 출력되는 정답 집계와 프로그램 출력을 비교)
+python gen_data.py 2000000 data/access_big.log
+java LogAggregator data/access_big.log 8
+java LogAggregator data/access_big.log 1
