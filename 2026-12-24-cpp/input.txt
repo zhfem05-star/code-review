@@ -1,0 +1,13 @@
+# 빌드(오늘 폴더에서):  g++ -std=c++17 -I. main.cpp demo.cpp -o demo
+# 실행:               ./demo input.txt   (Windows: demo.exe input.txt)
+# 한 줄에 하나씩: A <bytes> = Allocate, AL <bytes> = AllocateAligned
+# 아래 순서를 바꾸거나 숫자를 바꿔 가며 MemoryUsage와 주소 차이가 어떻게 변하는지 관찰해 보세요.
+A 100
+A 3
+AL 16
+A 2000
+A 50
+A 900
+A 3000
+A 200
+AL 8
