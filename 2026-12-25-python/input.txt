@@ -1,0 +1,9 @@
+{"user_id": "u2", "ts": "2026-12-24T10:05:00Z", "event": "page_view"}
+{"user_id": "u1", "ts": "2026-12-24T09:00:00Z", "event": "page_view"}
+{"user_id": "u1", "ts": "2026-12-24T09:10:00Z", "event": "add_to_cart"}
+{"user_id": "u1", "ts": "2026-12-24T09:10:00Z", "event": "add_to_cart"}
+
+{"user_id": "u1", "ts": "2026-12-24T10:00:00Z", "event": "page_view"}
+{"user_id": "u2", "ts": "2026-12-24 10:20:00", "event": "page_view"}
+{"user_id": "u2", "ts": "2026-12-24T10:20:00Z", "event": "purchase"
+{"user_id": "u2", "ts": "2026-12-24T10:00:00Z", "event": "search", "ref": "ad"}

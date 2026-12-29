@@ -1,0 +1,11 @@
+SQL 과제라 이 파일은 입력으로 쓰지 않는다. 실행 방법만 적어 둔다.
+
+로컬 PostgreSQL이 있을 때:
+  psql -d <DB이름> -f seed.sql                                   # 테이블 생성 + 테스트 데이터 (다시 실행하면 초기화)
+  psql -d <DB이름> -v target_date=2026-12-26 -f query.sql        # 적재 실행
+  psql -d <DB이름> -c "SELECT * FROM mart_daily_product_sales ORDER BY product_id"   # 적재 결과 확인
+
+세션 타임존을 바꿔 보고 싶으면 psql 안에서: SET TimeZone = 'UTC';
+query.sql 이 리뷰 대상 원본이다. 줄 번호는 이 파일 기준(첫 줄 = L1).
+
+로컬 PostgreSQL이 없어도 "리뷰 제출" 때 Claude가 클라우드 PostgreSQL에서 확인해 준다.
