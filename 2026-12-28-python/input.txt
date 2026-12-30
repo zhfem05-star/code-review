@@ -1,0 +1,14 @@
+# playground.py 시나리오 (한 줄 = 한 번의 retry.sleep() 호출)
+# 형식: factor=<backoff_factor> history=<상태코드,...> [retry_after=<헤더값>] [jitter=<초>] [max=<초>]
+#   history 의 301>/next 는 /next 로 리다이렉트된 기록. retry_after 값의 공백은 _ 로 씁니다.
+#   줄을 자유롭게 추가·수정해서 실험해 보세요.
+factor=0 history=503,503,503
+factor=0.5 history=503
+factor=0.5 history=503,503
+factor=0.5 history=503,503,503
+factor=0.5 history=503,503,503,503
+factor=0.5 history=503,503,503,503,503,503,503,503,503,503
+factor=0.5 history=503,503,301>/next,503
+factor=0.5 history=503,503,503 jitter=1.0
+factor=0.5 history=429,429,429 retry_after=3
+factor=0.5 history=503,503,503 retry_after=Wed,_21_Oct_2015_07:28:00_GMT
