@@ -1,0 +1,11 @@
+# 2026-12-30 Java 코드 리뷰 — 실행 방법
+# 이 프로그램은 표준 입력이 아니라 샤드 CSV가 들어 있는 폴더 경로를 인자로 받는다.
+
+javac ShardAggregator.java
+java ShardAggregator data/sample            # 작은 샘플 (샤드 3개)
+
+# 대용량 (생성 후 출력되는 정답 집계와 프로그램 출력을 비교)
+python gen_data.py 16 500000 data/big
+java ShardAggregator data/big
+
+# 샘플 샤드를 복사해서 직접 줄을 고치거나 추가해 실험해 봐도 된다.
